@@ -1,4 +1,4 @@
-// Edit this file to personalise the portfolio. Content is taken from the résumé in /public.
+// Edit this file to personalise the portfolio. Content is taken from the CVs in /public/cv.
 
 export const profile = {
   name: "Maria Angela B. Valencia",
@@ -10,14 +10,19 @@ export const profile = {
   email: "angelavalencia876@gmail.com",
   phone: "+63 916 175 8426",
   phoneHref: "tel:+639161758426",
-  portrait: "/mv.png",
+  portrait: "/portrait-black.jpg",
   avatar: "/avatar.svg",
-  cv: "/Valencia-MariaAngela-Resume.pdf",
-  cvFileName: "Valencia-MariaAngela-Resume.pdf",
   available: true,
   badge: "FRONT-END DEVELOPER · SINCE 2023 ·",
   linkedin: "https://linkedin.com/in/ma-valencia",
 };
+
+// One CV per role category; files live in /public/cv.
+export const cvs = [
+  { category: "Front-End Developer", file: "Valencia-MariaAngela-CV-FrontEndDev.pdf" },
+  { category: "Web Developer", file: "Valencia-MariaAngela-CV-WebDev.pdf" },
+  { category: "Email Marketing Developer", file: "Valencia-MariaAngela-CV-EmailDev.pdf" },
+];
 
 export const stats = [
   { value: "3+", label: "Years of experience" },

@@ -19,7 +19,7 @@ export function ProfileCard() {
           fill
           priority
           sizes="(min-width: 1024px) 400px, 100vw"
-          className="origin-bottom scale-115 object-cover transition-[filter] duration-700 dark:grayscale"
+          className="origin-[50%_26%] scale-120 object-cover object-[50%_20%] lg:scale-100 lg:object-top"
         />
         <div className="absolute inset-0 bg-linear-to-b from-transparent via-transparent via-45% to-black/90" />
 
@@ -58,7 +58,7 @@ export function ProfileCard() {
             >
               Let&rsquo;s talk
             </a>
-            <a href={profile.cv} download={profile.cvFileName} className="ml-2 flex items-center gap-2 text-sm text-white/80 transition hover:text-white">
+            <a href="#contact" className="ml-2 flex items-center gap-2 text-sm text-white/80 transition hover:text-white">
               <FileText className="size-4" />
               Download CV
             </a>

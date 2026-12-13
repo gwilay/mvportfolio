@@ -1,6 +1,6 @@
 import type { CSSProperties, ReactNode } from "react";
 import { ArrowUpRight, Award, FileText, GraduationCap, Mail, MapPin, Phone } from "lucide-react";
-import { certificates, education, experience, profile, projects, services, skills, summary } from "@/lib/data";
+import { certificates, education, experience, profile, projects, cvs, services, skills, summary } from "@/lib/data";
 import { LinkedInIcon } from "./icons";
 import { Reveal } from "./reveal";
 
@@ -184,13 +184,22 @@ export function Contact() {
           </span>
           {profile.email}
         </a>
-        <a
-          href={profile.cv}
-          download={profile.cvFileName}
-          className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-6 py-4 text-sm transition hover:border-fg"
-        >
-          <FileText className="size-4" /> Download Resume
-        </a>
+      </Reveal>
+      <Reveal delay={50} className="mt-8">
+        <p className="text-sm text-muted">Download my CV</p>
+        <ul className="mt-3 flex flex-wrap gap-3">
+          {cvs.map((r) => (
+            <li key={r.file}>
+              <a
+                href={`/cv/${r.file}`}
+                download={r.file}
+                className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-5 py-3 text-sm transition hover:border-fg"
+              >
+                <FileText className="size-4" /> {r.category}
+              </a>
+            </li>
+          ))}
+        </ul>
       </Reveal>
       <Reveal delay={100} as="ul" className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm text-muted">
         {links.map(({ href, label, Icon }) => (
